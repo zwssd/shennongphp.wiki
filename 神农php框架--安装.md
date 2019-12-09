@@ -14,4 +14,4 @@ composer create-project zwssd/shennongphp:dev-master
 
 @git 方法：
 
-git clone https://github.com/zwssd/shennongph
+git clone https://github.com/zwssd/shennongphp
